@@ -1,0 +1,77 @@
+*{
+  font-family: "Poppins", sans-serif;
+  /* font-weight: 100;
+  font-style: normal;  */
+}
+.main-div{
+    display:flex;
+    flex-wrap: wrap;
+    gap:30px;
+    padding:20px 40px;
+    width:95%;
+    height:500px;
+    background-color: #EAF2FF;
+    padding:30px; 
+    overflow-y: auto;       
+    overflow-x: hidden; 
+   
+}
+.card{
+     width:200px;
+     height:auto;
+     background-color:#FFFFFF;
+     border:none;
+     border-radius: 20px;
+     padding:10px 20px;
+     flex-basis:28%;
+}
+.select1{
+    border:none;
+    background-color:green;
+    padding:5px 10px;
+    border-radius:20px;
+    color:white;
+}
+.select2{
+    border:none;
+    background-color:red;
+    padding:5px 10px;
+    border-radius:20px;
+    color:white;
+}
+.button1{
+    padding:5px 20px;
+    margin-left:50px;
+    border:none;
+    border-radius:20px;
+    background-color: rgb(122, 5, 5);
+    color:white;
+
+}
+.input{
+    display:flex;
+    margin-top:30px;
+    margin-bottom: 10px;
+    padding:30px;
+    justify-content: center;
+    gap:30px;
+    background-color:  #EAF2FF;
+    border-radius:20px;
+}
+.inp1{
+    padding:6px 30px;
+    border:none;
+    border-radius:20px;
+}
+.select{
+    border:none;
+    padding:10px;
+    border-radius:10px;
+}
+.btn1{
+    border:none;
+    border-radius: 20px;
+    padding:10px 20px;
+    background-color: red;
+    color:white;
+}
